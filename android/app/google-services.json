@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1085441248556",
+    "project_id": "revesta-capital-34f9b",
+    "storage_bucket": "revesta-capital-34f9b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1085441248556:android:01f4c7a92798a348397089",
+        "android_client_info": {
+          "package_name": "com.revestacapitalll"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCESC8Q-glxfh9yDvNjX-FbZrGSbNvmubA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1085441248556:android:c57f61a5002ce379397089",
+        "android_client_info": {
+          "package_name": "com.wweealthssttreamml"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCESC8Q-glxfh9yDvNjX-FbZrGSbNvmubA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
